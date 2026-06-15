@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="894" height="404" viewBox="0 0 894 404">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="42" y="34" font-size="24" font-weight="700" fill="#1b2430">国家优势项目热力图</text>
+<text x="42" y="58" font-size="14" fill="#586374">颜色越深表示该国家在该项目中的奖牌记录越多</text>
+<text x="164.0" y="78" font-size="12" text-anchor="middle" fill="#253041">Athletics</text>
+<text x="256.0" y="78" font-size="12" text-anchor="middle" fill="#253041">Swimming</text>
+<text x="348.0" y="78" font-size="12" text-anchor="middle" fill="#253041">Gymnastics</text>
+<text x="440.0" y="78" font-size="12" text-anchor="middle" fill="#253041">Diving</text>
+<text x="532.0" y="78" font-size="12" text-anchor="middle" fill="#253041">Table Tennis</text>
+<text x="624.0" y="78" font-size="12" text-anchor="middle" fill="#253041">Weightlifting</text>
+<text x="716.0" y="78" font-size="12" text-anchor="middle" fill="#253041">Shooting</text>
+<text x="808.0" y="78" font-size="12" text-anchor="middle" fill="#253041">Rowing</text>
+<text x="104" y="118" font-size="13" text-anchor="end" fill="#253041">USA</text>
+<rect x="118" y="92" width="90" height="40" fill="rgb(57,165,170)" stroke="#ffffff"/>
+<text x="164.0" y="118" font-size="12" text-anchor="middle" fill="#102030">1080</text>
+<rect x="210" y="92" width="90" height="40" fill="rgb(57,165,170)" stroke="#ffffff"/>
+<text x="256.0" y="118" font-size="12" text-anchor="middle" fill="#102030">1078</text>
+<rect x="302" y="92" width="90" height="40" fill="rgb(203,231,233)" stroke="#ffffff"/>
+<text x="348.0" y="118" font-size="12" text-anchor="middle" fill="#102030">194</text>
+<rect x="394" y="92" width="90" height="40" fill="rgb(211,235,237)" stroke="#ffffff"/>
+<text x="440.0" y="118" font-size="12" text-anchor="middle" fill="#102030">140</text>
+<rect x="486" y="92" width="90" height="40" fill="rgb(235,246,248)" stroke="#ffffff"/>
+<rect x="578" y="92" width="90" height="40" fill="rgb(228,242,244)" stroke="#ffffff"/>
+<text x="624.0" y="118" font-size="12" text-anchor="middle" fill="#102030">42</text>
+<rect x="670" y="92" width="90" height="40" fill="rgb(203,231,234)" stroke="#ffffff"/>
+<text x="716.0" y="118" font-size="12" text-anchor="middle" fill="#102030">193</text>
+<rect x="762" y="92" width="90" height="40" fill="rgb(173,217,220)" stroke="#ffffff"/>
+<text x="808.0" y="118" font-size="12" text-anchor="middle" fill="#102030">375</text>
+<text x="104" y="160" font-size="13" text-anchor="end" fill="#253041">China</text>
+<rect x="118" y="134" width="90" height="40" fill="rgb(230,243,246)" stroke="#ffffff"/>
+<text x="164.0" y="160" font-size="12" text-anchor="middle" fill="#102030">27</text>
+<rect x="210" y="134" width="90" height="40" fill="rgb(223,240,242)" stroke="#ffffff"/>
+<text x="256.0" y="160" font-size="12" text-anchor="middle" fill="#102030">70</text>
+<rect x="302" y="134" width="90" height="40" fill="rgb(217,237,240)" stroke="#ffffff"/>
+<text x="348.0" y="160" font-size="12" text-anchor="middle" fill="#102030">109</text>
+<rect x="394" y="134" width="90" height="40" fill="rgb(220,239,241)" stroke="#ffffff"/>
+<text x="440.0" y="160" font-size="12" text-anchor="middle" fill="#102030">88</text>
+<rect x="486" y="134" width="90" height="40" fill="rgb(221,239,242)" stroke="#ffffff"/>
+<text x="532.0" y="160" font-size="12" text-anchor="middle" fill="#102030">83</text>
+<rect x="578" y="134" width="90" height="40" fill="rgb(225,241,243)" stroke="#ffffff"/>
+<text x="624.0" y="160" font-size="12" text-anchor="middle" fill="#102030">57</text>
+<rect x="670" y="134" width="90" height="40" fill="rgb(225,241,243)" stroke="#ffffff"/>
+<text x="716.0" y="160" font-size="12" text-anchor="middle" fill="#102030">56</text>
+<rect x="762" y="134" width="90" height="40" fill="rgb(230,243,245)" stroke="#ffffff"/>
+<text x="808.0" y="160" font-size="12" text-anchor="middle" fill="#102030">29</text>
+<text x="104" y="202" font-size="13" text-anchor="end" fill="#253041">Russia</text>
+<rect x="118" y="176" width="90" height="40" fill="rgb(173,217,220)" stroke="#ffffff"/>
+<text x="164.0" y="202" font-size="12" text-anchor="middle" fill="#102030">374</text>
+<rect x="210" y="176" width="90" height="40" fill="rgb(202,231,233)" stroke="#ffffff"/>
+<text x="256.0" y="202" font-size="12" text-anchor="middle" fill="#102030">197</text>
+<rect x="302" y="176" width="90" height="40" fill="rgb(169,216,219)" stroke="#ffffff"/>
+<text x="348.0" y="202" font-size="12" text-anchor="middle" fill="#102030">399</text>
+<rect x="394" y="176" width="90" height="40" fill="rgb(227,242,244)" stroke="#ffffff"/>
+<text x="440.0" y="202" font-size="12" text-anchor="middle" fill="#102030">44</text>
+<rect x="486" y="176" width="90" height="40" fill="rgb(235,246,248)" stroke="#ffffff"/>
+<rect x="578" y="176" width="90" height="40" fill="rgb(219,238,240)" stroke="#ffffff"/>
+<text x="624.0" y="202" font-size="12" text-anchor="middle" fill="#102030">97</text>
+<rect x="670" y="176" width="90" height="40" fill="rgb(219,239,241)" stroke="#ffffff"/>
+<text x="716.0" y="202" font-size="12" text-anchor="middle" fill="#102030">93</text>
+<rect x="762" y="176" width="90" height="40" fill="rgb(205,232,235)" stroke="#ffffff"/>
+<text x="808.0" y="202" font-size="12" text-anchor="middle" fill="#102030">177</text>
+<text x="104" y="244" font-size="13" text-anchor="end" fill="#253041">Germany</text>
+<rect x="118" y="218" width="90" height="40" fill="rgb(174,218,221)" stroke="#ffffff"/>
+<text x="164.0" y="244" font-size="12" text-anchor="middle" fill="#102030">365</text>
+<rect x="210" y="218" width="90" height="40" fill="rgb(174,218,221)" stroke="#ffffff"/>
+<text x="256.0" y="244" font-size="12" text-anchor="middle" fill="#102030">367</text>
+<rect x="302" y="218" width="90" height="40" fill="rgb(207,233,236)" stroke="#ffffff"/>
+<text x="348.0" y="244" font-size="12" text-anchor="middle" fill="#102030">164</text>
+<rect x="394" y="218" width="90" height="40" fill="rgb(228,243,245)" stroke="#ffffff"/>
+<text x="440.0" y="244" font-size="12" text-anchor="middle" fill="#102030">37</text>
+<rect x="486" y="218" width="90" height="40" fill="rgb(232,244,246)" stroke="#ffffff"/>
+<text x="532.0" y="244" font-size="12" text-anchor="middle" fill="#102030">16</text>
+<rect x="578" y="218" width="90" height="40" fill="rgb(227,242,244)" stroke="#ffffff"/>
+<text x="624.0" y="244" font-size="12" text-anchor="middle" fill="#102030">43</text>
+<rect x="670" y="218" width="90" height="40" fill="rgb(225,241,243)" stroke="#ffffff"/>
+<text x="716.0" y="244" font-size="12" text-anchor="middle" fill="#102030">58</text>
+<rect x="762" y="218" width="90" height="40" fill="rgb(157,210,213)" stroke="#ffffff"/>
+<text x="808.0" y="244" font-size="12" text-anchor="middle" fill="#102030">471</text>
+<text x="104" y="286" font-size="13" text-anchor="end" fill="#253041">UK</text>
+<rect x="118" y="260" width="90" height="40" fill="rgb(179,220,223)" stroke="#ffffff"/>
+<text x="164.0" y="286" font-size="12" text-anchor="middle" fill="#102030">338</text>
+<rect x="210" y="260" width="90" height="40" fill="rgb(214,236,238)" stroke="#ffffff"/>
+<text x="256.0" y="286" font-size="12" text-anchor="middle" fill="#102030">127</text>
+<rect x="302" y="260" width="90" height="40" fill="rgb(226,242,244)" stroke="#ffffff"/>
+<text x="348.0" y="286" font-size="12" text-anchor="middle" fill="#102030">51</text>
+<rect x="394" y="260" width="90" height="40" fill="rgb(232,245,247)" stroke="#ffffff"/>
+<text x="440.0" y="286" font-size="12" text-anchor="middle" fill="#102030">13</text>
+<rect x="486" y="260" width="90" height="40" fill="rgb(235,246,248)" stroke="#ffffff"/>
+<rect x="578" y="260" width="90" height="40" fill="rgb(233,245,247)" stroke="#ffffff"/>
+<text x="624.0" y="286" font-size="12" text-anchor="middle" fill="#102030">7</text>
+<rect x="670" y="260" width="90" height="40" fill="rgb(218,238,240)" stroke="#ffffff"/>
+<text x="716.0" y="286" font-size="12" text-anchor="middle" fill="#102030">99</text>
+<rect x="762" y="260" width="90" height="40" fill="rgb(190,225,228)" stroke="#ffffff"/>
+<text x="808.0" y="286" font-size="12" text-anchor="middle" fill="#102030">270</text>
+<text x="104" y="328" font-size="13" text-anchor="end" fill="#253041">Japan</text>
+<rect x="118" y="302" width="90" height="40" fill="rgb(229,243,245)" stroke="#ffffff"/>
+<text x="164.0" y="328" font-size="12" text-anchor="middle" fill="#102030">31</text>
+<rect x="210" y="302" width="90" height="40" fill="rgb(214,236,239)" stroke="#ffffff"/>
+<text x="256.0" y="328" font-size="12" text-anchor="middle" fill="#102030">123</text>
+<rect x="302" y="302" width="90" height="40" fill="rgb(207,233,236)" stroke="#ffffff"/>
+<text x="348.0" y="328" font-size="12" text-anchor="middle" fill="#102030">166</text>
+<rect x="394" y="302" width="90" height="40" fill="rgb(235,246,248)" stroke="#ffffff"/>
+<rect x="486" y="302" width="90" height="40" fill="rgb(233,245,247)" stroke="#ffffff"/>
+<text x="532.0" y="328" font-size="12" text-anchor="middle" fill="#102030">10</text>
+<rect x="578" y="302" width="90" height="40" fill="rgb(232,244,246)" stroke="#ffffff"/>
+<text x="624.0" y="328" font-size="12" text-anchor="middle" fill="#102030">14</text>
+<rect x="670" y="302" width="90" height="40" fill="rgb(234,245,247)" stroke="#ffffff"/>
+<text x="716.0" y="328" font-size="12" text-anchor="middle" fill="#102030">6</text>
+<rect x="762" y="302" width="90" height="40" fill="rgb(235,246,248)" stroke="#ffffff"/>
+</svg>

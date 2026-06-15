@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="70" y="34" font-size="24" font-weight="700" fill="#1b2430">主要国家夏季奥运奖牌记录趋势</text>
+<text x="70" y="58" font-size="14" fill="#586374">1984-2016，按运动员-项目获奖记录计数</text>
+<line x1="70" y1="450" x2="950" y2="450" stroke="#cfd6df"/>
+<line x1="70" y1="70" x2="70" y2="450" stroke="#cfd6df"/>
+<line x1="70" y1="450.0" x2="950" y2="450.0" stroke="#eef1f5"/>
+<text x="58" y="454.0" font-size="12" text-anchor="end" fill="#647180">0</text>
+<line x1="70" y1="374.4" x2="950" y2="374.4" stroke="#eef1f5"/>
+<text x="58" y="378.4" font-size="12" text-anchor="end" fill="#647180">70</text>
+<line x1="70" y1="298.9" x2="950" y2="298.9" stroke="#eef1f5"/>
+<text x="58" y="302.9" font-size="12" text-anchor="end" fill="#647180">140</text>
+<line x1="70" y1="223.3" x2="950" y2="223.3" stroke="#eef1f5"/>
+<text x="58" y="227.3" font-size="12" text-anchor="end" fill="#647180">210</text>
+<line x1="70" y1="147.7" x2="950" y2="147.7" stroke="#eef1f5"/>
+<text x="58" y="151.7" font-size="12" text-anchor="end" fill="#647180">280</text>
+<line x1="70" y1="72.2" x2="950" y2="72.2" stroke="#eef1f5"/>
+<text x="58" y="76.2" font-size="12" text-anchor="end" fill="#647180">350</text>
+<text x="70.0" y="490" font-size="12" text-anchor="middle" fill="#647180">1984</text>
+<text x="290.0" y="490" font-size="12" text-anchor="middle" fill="#647180">1992</text>
+<text x="510.0" y="490" font-size="12" text-anchor="middle" fill="#647180">2000</text>
+<text x="730.0" y="490" font-size="12" text-anchor="middle" fill="#647180">2008</text>
+<text x="950.0" y="490" font-size="12" text-anchor="middle" fill="#647180">2016</text>
+<polyline points="70.0,70.0 180.0,226.5 290.0,208.2 400.0,170.4 510.0,188.8 620.0,166.1 730.0,107.8 840.0,182.3 950.0,165.0" fill="none" stroke="#245c8f" stroke-width="3"/>
+<circle cx="70.0" cy="70.0" r="3.5" fill="#245c8f"/>
+<circle cx="180.0" cy="226.5" r="3.5" fill="#245c8f"/>
+<circle cx="290.0" cy="208.2" r="3.5" fill="#245c8f"/>
+<circle cx="400.0" cy="170.4" r="3.5" fill="#245c8f"/>
+<circle cx="510.0" cy="188.8" r="3.5" fill="#245c8f"/>
+<circle cx="620.0" cy="166.1" r="3.5" fill="#245c8f"/>
+<circle cx="730.0" cy="107.8" r="3.5" fill="#245c8f"/>
+<circle cx="840.0" cy="182.3" r="3.5" fill="#245c8f"/>
+<circle cx="950.0" cy="165.0" r="3.5" fill="#245c8f"/>
+<polyline points="70.0,370.1 180.0,393.9 290.0,361.5 400.0,334.5 510.0,364.7 620.0,346.4 730.0,251.4 840.0,314.0 950.0,328.0" fill="none" stroke="#c43b36" stroke-width="3"/>
+<circle cx="70.0" cy="370.1" r="3.5" fill="#c43b36"/>
+<circle cx="180.0" cy="393.9" r="3.5" fill="#c43b36"/>
+<circle cx="290.0" cy="361.5" r="3.5" fill="#c43b36"/>
+<circle cx="400.0" cy="334.5" r="3.5" fill="#c43b36"/>
+<circle cx="510.0" cy="364.7" r="3.5" fill="#c43b36"/>
+<circle cx="620.0" cy="346.4" r="3.5" fill="#c43b36"/>
+<circle cx="730.0" cy="251.4" r="3.5" fill="#c43b36"/>
+<circle cx="840.0" cy="314.0" r="3.5" fill="#c43b36"/>
+<circle cx="950.0" cy="328.0" r="3.5" fill="#c43b36"/>
+<polyline points="180.0,126.1 290.0,212.5 400.0,325.9 510.0,248.1 620.0,246.0 730.0,296.7 840.0,298.9 950.0,325.9" fill="none" stroke="#7b4ea3" stroke-width="3"/>
+<circle cx="180.0" cy="126.1" r="3.5" fill="#7b4ea3"/>
+<circle cx="290.0" cy="212.5" r="3.5" fill="#7b4ea3"/>
+<circle cx="400.0" cy="325.9" r="3.5" fill="#7b4ea3"/>
+<circle cx="510.0" cy="248.1" r="3.5" fill="#7b4ea3"/>
+<circle cx="620.0" cy="246.0" r="3.5" fill="#7b4ea3"/>
+<circle cx="730.0" cy="296.7" r="3.5" fill="#7b4ea3"/>
+<circle cx="840.0" cy="298.9" r="3.5" fill="#7b4ea3"/>
+<circle cx="950.0" cy="325.9" r="3.5" fill="#7b4ea3"/>
+<polyline points="70.0,279.4 180.0,130.5 290.0,236.2 400.0,316.1 510.0,322.6 620.0,289.1 730.0,343.1 840.0,348.5 950.0,278.4" fill="none" stroke="#4b8f5a" stroke-width="3"/>
+<circle cx="70.0" cy="279.4" r="3.5" fill="#4b8f5a"/>
+<circle cx="180.0" cy="130.5" r="3.5" fill="#4b8f5a"/>
+<circle cx="290.0" cy="236.2" r="3.5" fill="#4b8f5a"/>
+<circle cx="400.0" cy="316.1" r="3.5" fill="#4b8f5a"/>
+<circle cx="510.0" cy="322.6" r="3.5" fill="#4b8f5a"/>
+<circle cx="620.0" cy="289.1" r="3.5" fill="#4b8f5a"/>
+<circle cx="730.0" cy="343.1" r="3.5" fill="#4b8f5a"/>
+<circle cx="840.0" cy="348.5" r="3.5" fill="#4b8f5a"/>
+<circle cx="950.0" cy="278.4" r="3.5" fill="#4b8f5a"/>
+<polyline points="70.0,373.4 180.0,391.7 290.0,396.0 400.0,421.9 510.0,391.7 620.0,388.5 730.0,362.6 840.0,314.0 950.0,293.5" fill="none" stroke="#d28a28" stroke-width="3"/>
+<circle cx="70.0" cy="373.4" r="3.5" fill="#d28a28"/>
+<circle cx="180.0" cy="391.7" r="3.5" fill="#d28a28"/>
+<circle cx="290.0" cy="396.0" r="3.5" fill="#d28a28"/>
+<circle cx="400.0" cy="421.9" r="3.5" fill="#d28a28"/>
+<circle cx="510.0" cy="391.7" r="3.5" fill="#d28a28"/>
+<circle cx="620.0" cy="388.5" r="3.5" fill="#d28a28"/>
+<circle cx="730.0" cy="362.6" r="3.5" fill="#d28a28"/>
+<circle cx="840.0" cy="314.0" r="3.5" fill="#d28a28"/>
+<circle cx="950.0" cy="293.5" r="3.5" fill="#d28a28"/>
+<polyline points="70.0,397.1 180.0,428.4 290.0,399.3 400.0,404.7 510.0,402.5 620.0,349.6 730.0,394.9 840.0,359.3 950.0,380.9" fill="none" stroke="#2f8f8f" stroke-width="3"/>
+<circle cx="70.0" cy="397.1" r="3.5" fill="#2f8f8f"/>
+<circle cx="180.0" cy="428.4" r="3.5" fill="#2f8f8f"/>
+<circle cx="290.0" cy="399.3" r="3.5" fill="#2f8f8f"/>
+<circle cx="400.0" cy="404.7" r="3.5" fill="#2f8f8f"/>
+<circle cx="510.0" cy="402.5" r="3.5" fill="#2f8f8f"/>
+<circle cx="620.0" cy="349.6" r="3.5" fill="#2f8f8f"/>
+<circle cx="730.0" cy="394.9" r="3.5" fill="#2f8f8f"/>
+<circle cx="840.0" cy="359.3" r="3.5" fill="#2f8f8f"/>
+<circle cx="950.0" cy="380.9" r="3.5" fill="#2f8f8f"/>
+<rect x="720" y="68" width="14" height="14" fill="#245c8f"/>
+<text x="742" y="80" font-size="13" fill="#253041">USA</text>
+<rect x="720" y="92" width="14" height="14" fill="#c43b36"/>
+<text x="742" y="104" font-size="13" fill="#253041">China</text>
+<rect x="720" y="116" width="14" height="14" fill="#7b4ea3"/>
+<text x="742" y="128" font-size="13" fill="#253041">Russia</text>
+<rect x="720" y="140" width="14" height="14" fill="#4b8f5a"/>
+<text x="742" y="152" font-size="13" fill="#253041">Germany</text>
+<rect x="720" y="164" width="14" height="14" fill="#d28a28"/>
+<text x="742" y="176" font-size="13" fill="#253041">UK</text>
+<rect x="720" y="188" width="14" height="14" fill="#2f8f8f"/>
+<text x="742" y="200" font-size="13" fill="#253041">Japan</text>
+</svg>
